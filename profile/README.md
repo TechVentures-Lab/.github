@@ -1,65 +1,26 @@
-# 🚀 TECH VENTURES VCC. 
+# Tech Ventures R&D Lab
 
-**Website:** [techventures.systems](https://techventures.systems/)
+**Website:** [techventures.systems](https://techventures.systems)
 
-### Automated Software Solutions & Venture Studio
-[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-blue.svg)](https://opensource.org/licenses/MIT)
-[![Location](https://img.shields.io/badge/HQ-Sandanski%2C%20BG-red)](https://maps.google.com)
-[![Status](https://img.shields.io/badge/Status-Active%20Development-green)]()
+European Applied AI & High-Assurance Systems R&D Laboratory — deterministic infrastructure, privacy-preserving telemetry, and civilian compliance tooling.
 
----
+## About
 
-## 🏢 About Us
+"TECH VENTURES" ДПК (Tech Ventures R&D Lab) is an independent European applied AI and high-assurance systems R&D laboratory based in Bulgaria. We build deterministic software, privacy-preserving telemetry, and civilian B2B compliance and resilience tooling.
 
-**TECH VENTURES EDPK** is an AI and Remote-First **Deep Technology Lab** based in Bulgaria. We specialize in **Rapid Application Development (RAD)** and the engineering of proprietary software assets.
+**Core activity:** Computer Programming & Software Engineering (NACE 62.01).
 
-Our mission is to build scalable, AI-driven solutions that automate complex business processes (B2B) and minimize human-in-the-loop friction.
+## Focus Areas
 
-> **Core Activity:** Computer Programming & Software Engineering (NACE 62.01)
+- Applied AI and automation systems
+- Deterministic infrastructure and software supply-chain integrity (SBOM / OCSF / EU CRA tooling)
+- Privacy-preserving telemetry and high-assurance systems
+- Civilian B2B compliance and resilience tooling
 
----
+## Contact
 
-## 🛠️ Tech Stack & Methodology
-
-We are technology-agnostic builders, utilizing modern cloud infrastructure for speed and scalability.
-
-* **Frontend:** React, Tailwind CSS, TypeScript
-* **Backend:** Node.js, Python (FastAPI), Docker
-* **AI/ML:** OpenAI API, Tesseract.js (OCR), Azure Document Intelligence
-* **Infrastructure:** AWS, Google Cloud, Cloudflare
+- Business and partnership inquiries: info@techventures.systems
+- Registered HQ: Ul. Svoboda 7, Sandanski, 2800, Bulgaria
 
 ---
-
-## ⚡ Active Projects / Roadmap
-
-### 🔹 Project Alpha: Financial Automation Suite (FIN-AUTO-01)
-A suite of B2B tools designed to streamline cross-border financial workflows and currency calculations.
-
-* **Current Status:** `Alpha/ poc`
-* **Key Features:**
-    * Real-time BGN/EUR Conversion Engine.
-    * Partial Client-side OCR for Invoice Processing.
-    * Automated VAT extraction logic.
-
-### 🔹 R&D Lab (Sandbox Environments)
-Experimental projects focusing on:
-* E-commerce Automation & Logistics Algorithms.
-* AI Agents for Customer Engagement.
-* Global SME mandatory workflows.
-
----
-
-## 📍 Operational Footprint
-
-* **Registered HQ:** Ul. Svoboda 7, Sandanski, 2800, Bulgaria
-* **Dev Hub:** Plovdiv, Bulgaria (Proslav Distr.)
-* **Region:** EEA & North America Focus
-
----
-
-### 📬 Contact
-For business inquiries or partnership opportunities:
-📧 **info@techventures.systems**
-
----
-*© 2025 TECH VENTURES EDPK. All proprietary code and assets are owned by the company.*
+*© 2026 "TECH VENTURES" ДПК (Tech Ventures R&D Lab). Open-source projects published by the lab are MIT-licensed unless stated otherwise.*
