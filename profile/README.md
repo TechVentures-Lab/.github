@@ -11,7 +11,7 @@
 
 ## 🏢 About Us
 
-**TECH VENTURES EDPK** is a Remote-First **Technology Venture Studio** based in Bulgaria. We specialize in **Rapid Application Development (RAD)** and the engineering of proprietary software assets.
+**TECH VENTURES EDPK** is an AI and Remote-First **Deep Technology Lab** based in Bulgaria. We specialize in **Rapid Application Development (RAD)** and the engineering of proprietary software assets.
 
 Our mission is to build scalable, AI-driven solutions that automate complex business processes (B2B) and minimize human-in-the-loop friction.
 
